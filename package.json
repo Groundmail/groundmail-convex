@@ -65,7 +65,7 @@
     "@edge-runtime/vm": "^5.0.0",
     "@types/node": "^22.20.5",
     "convex": "^1.47.0",
-    "convex-test": "^0.0.67",
+    "convex-test": "^0.0.71",
     "typescript": "^5.9.3",
     "vitest": "^5.1.0"
   }
