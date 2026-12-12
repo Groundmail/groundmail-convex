@@ -119,7 +119,7 @@ export function attachmentContentType(attachment: { filename: string; contentTyp
 
 /**
  * A Groundmail webhook event, as posted to your endpoint. `data` carries the
- * fields documented at https://docs.groundmail.dev/api/webhooks.
+ * fields documented at https://docs.groundmail.dev/webhooks.
  */
 export const vEmailEvent = v.object({
   type: v.string(),

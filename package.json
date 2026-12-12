@@ -1,6 +1,6 @@
 {
   "name": "@groundmail/convex",
-  "version": "0.1.2",
+  "version": "0.1.3",
   "description": "Convex component for sending email with Groundmail: durable sends, idempotent retries and delivery status from webhooks",
   "license": "MIT",
   "type": "module",
